@@ -1,4 +1,4 @@
-# 🧠 Document Embeddings
+# 🧠 Ollama Doc Chat
 
 This project is a Django-based backend for generating and storing document embeddings using [FAISS](https://github.com/facebookresearch/faiss) as a vector database. It integrates with [Ollama](https://ollama.com/) for generating embeddings via LLaMA 3 and `nomic-embed-text`, and uses Celery for asynchronous task processing.
 
@@ -22,8 +22,8 @@ Follow these steps to set up the project on your local machine.
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/har200105/document-embeddings-rag
-cd document-embeddings-rag
+git clone https://github.com/Harshitr2001/ollama-doc-chat
+cd ollama-doc-chat
 ```
 
 ### 2.Set Up Virtual Environment
